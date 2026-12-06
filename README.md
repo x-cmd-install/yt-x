@@ -39,22 +39,22 @@ Total: **4,259** lines of code across **11** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,697 · **Forks**: 83 · **Open issues**: 136 · **Contributors**: 31
+- **Stars**: 1,696 · **Forks**: 83 · **Open issues**: 135 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 51 · **Open PRs**: 0 · **Closed issues**: 136 · **Open issues**: 0 · **Commits**: 596
+- **Releases**: 21 · **Merged PRs**: 51 · **Open PRs**: 0 · **Closed issues**: 135 · **Open issues**: 0 · **Commits**: 596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 2 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-06 | 0 | 5 | 0 | 4 | 0 | 8 |
-| 90d | 2026-09-06 | 1 | 6 | 0 | 4 | 0 | 12 |
-| last180d | 2026-06-08 | 1 | 11 | 0 | 12 | 0 | 57 |
-| 360d | 2025-12-10 | 12 | 20 | 0 | 58 | 0 | 331 |
-| last720d | 2024-12-15 | 15 | 46 | 0 | 125 | 0 | 503 |
+| 30d | 2026-11-06 | 0 | 2 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 5 | 0 | 3 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 6 | 0 | 3 | 0 | 0 |
+| last180d | 2026-06-09 | 1 | 11 | 0 | 11 | 0 | 0 |
+| 360d | 2025-12-11 | 12 | 20 | 0 | 57 | 0 | 0 |
+| last720d | 2024-12-16 | 15 | 46 | 0 | 124 | 0 | 502 |
 
 ## Release assets
 
@@ -70,6 +70,10 @@ Total: **4,259** lines of code across **11** files in the top 5 languages.
 | [yt-dlp.conf](https://github.com/Benexl/yt-x/releases/download/v0.8.7/yt-dlp.conf) | 1.1 KiB | `other` |
 | [yt-x](https://github.com/Benexl/yt-x/releases/download/v0.8.7/yt-x) | 166.9 KiB | `other` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/yt-x). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for yt-x lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `yt-x` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +83,4 @@ Install metadata for yt-x lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:46:06Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:11:30Z._
