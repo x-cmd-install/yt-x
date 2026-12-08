@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3280,
       "digest": "sha256:105b1a80a35e02de42f0bf1f95afd649f544fcf052fcdcc29f71212599d655c1",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-10-01T10:40:09Z",
       "updated_at": "2026-10-01T10:40:09Z",
       "browser_download_url": "https://github.com/Benexl/yt-x/releases/download/v0.8.7/catppuchin-mocha.theme"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4501,
       "digest": "sha256:9861dfe76faaf59f604e3fe394ea27e48566db2ed01a95f9bd4fb0f3a65d2f4b",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-10-01T10:40:09Z",
       "updated_at": "2026-10-01T10:40:09Z",
       "browser_download_url": "https://github.com/Benexl/yt-x/releases/download/v0.8.7/rofi-themes.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 170913,
       "digest": "sha256:efba5ebb1007f6c5966624d91eaaa48b5879ac5dd21be15058ee5ebb7c7d7077",
-      "download_count": 2342,
+      "download_count": 2380,
       "created_at": "2026-10-01T10:40:09Z",
       "updated_at": "2026-10-01T10:40:09Z",
       "browser_download_url": "https://github.com/Benexl/yt-x/releases/download/v0.8.7/yt-x"
