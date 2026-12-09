@@ -49,12 +49,12 @@ x install yt-x
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-09 | 0 | 5 | 0 | 3 | 0 | 8 |
-| 90d | 2026-09-09 | 1 | 6 | 0 | 3 | 0 | 12 |
-| last180d | 2026-06-11 | 1 | 11 | 0 | 11 | 0 | 37 |
-| 360d | 2025-12-13 | 12 | 20 | 0 | 56 | 0 | 329 |
-| last720d | 2024-12-18 | 15 | 46 | 0 | 124 | 0 | 500 |
+| 30d | 2026-11-09 | 0 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-10 | 0 | 5 | 0 | 2 | 0 | 8 |
+| 90d | 2026-09-10 | 1 | 6 | 0 | 3 | 0 | 12 |
+| last180d | 2026-06-12 | 1 | 10 | 0 | 10 | 0 | 37 |
+| 360d | 2025-12-14 | 12 | 20 | 0 | 56 | 0 | 329 |
+| last720d | 2024-12-19 | 15 | 46 | 0 | 124 | 0 | 500 |
 
 ## Release 资产
 
@@ -70,10 +70,6 @@ x install yt-x
 | [yt-dlp.conf](https://github.com/Benexl/yt-x/releases/download/v0.8.7/yt-dlp.conf) | 1.1 KiB | `other` |
 | [yt-x](https://github.com/Benexl/yt-x/releases/download/v0.8.7/yt-x) | 166.9 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/yt-x) 上共有 **3** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 yt-x 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `yt-x` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +79,4 @@ yt-x 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:14:08Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:55:34Z._
