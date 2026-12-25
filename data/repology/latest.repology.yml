@@ -1,4 +1,16 @@
 - repo: aur
+  srcname: yt-x
+  binname: yt-x
+  visiblename: yt-x
+  version: 0.8.7
+  origversion: 0.8.7-1
+  status: newest
+  summary: Browse youtube from your terminal
+  maintainers:
+    - gyfooya@aur
+  licenses:
+    - GPL
+- repo: aur
   srcname: yt-x-git
   binname: yt-x-git
   visiblename: yt-x-git
@@ -11,7 +23,17 @@
     - aethar@aur
   licenses:
     - MIT
-- repo: aur
+- repo: slackbuilds
+  srcname: multimedia/yt-x
+  visiblename: multimedia/yt-x
+  version: 0.8.6
+  origversion: null
+  status: outdated
+  maintainers:
+    - fernando.lopezjr@gmail.com
+  categories:
+    - multimedia
+- repo: vaur
   srcname: yt-x
   binname: yt-x
   visiblename: yt-x
@@ -23,13 +45,16 @@
     - gyfooya@aur
   licenses:
     - GPL
-- repo: slackbuilds
-  srcname: multimedia/yt-x
-  visiblename: multimedia/yt-x
-  version: 0.8.6
-  origversion: null
-  status: outdated
+- repo: vaur
+  srcname: yt-x-git
+  binname: yt-x-git
+  visiblename: yt-x-git
+  version: v0.8.7.r4.ge321147
+  origversion: v0.8.7.r4.ge321147-1
+  status: rolling
+  summary: Browse youtube from your terminal
   maintainers:
-    - fernando.lopezjr@gmail.com
-  categories:
-    - multimedia
+    - harilvfs@aur
+    - aethar@aur
+  licenses:
+    - MIT
